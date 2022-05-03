@@ -3,7 +3,7 @@
 # Build Instructions
 
 ## Build Pre-requisites
-First, ensure that both `ml-yacc` and `ml-ulex` are installed (on unix machines, this can be done with apt, e.g., `sudo apt-get install ml-yacc).
+First, ensure that both `ml-yacc` and `ml-ulex` are installed (on Unix machines this can be done with apt, e.g., `sudo apt-get install ml-yacc`).
 
 Then ensure that `smlnj` (and preferably `mlton` as well) is also installed.
 
