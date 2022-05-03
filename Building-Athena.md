@@ -12,7 +12,7 @@ Then ensure that `smlnj` (and preferably `mlton` as well) is also installed.
 
 ### Hacking Athena 
 
-Developing Athena is best done with smlnj. Bring up smlnj (after installing it), and then do: 
+Developing Athena is best done with `smlnj`. Bring up `smlnj` and then do: 
 
 `- CM.make("sources.cm");`
 
