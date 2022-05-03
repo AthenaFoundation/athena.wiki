@@ -26,8 +26,8 @@ to enter Athena's main REPL (read-eval-print loop). You can then go back and mak
 ### Producing a stand-alone program with smlnj
 
 * Make an Athena heap image by starting smlnj, compiling (with `- CM.make("sources.cm");`), and then doing one of the following, depending on how you prefer to use the stand-alone: <br>
-  * ```- SMLofNJ.exportFn("athena_image",fn (_,arg1::_) => (Athena.runWithStarterFileAndQuit(SOME(arg1)); 
-                                                          OS.Process.success));``` <br> if you want the executable to take as input an Athena file, execute that file, and then quit. This will save a file `athena_image.x86-linux` (the extension is OS-specic).
+  * ``- SMLofNJ.exportFn("athena_image",fn (_,arg1::_) => (Athena.runWithStarterFileAndQuit(SOME(arg1)); 
+                                                          OS.Process.success));`` <br> if you want the executable to take as input an Athena file, execute that file, and then quit. This will save a file `athena_image.x86-linux` (the extension is OS-specic).
   * `- SMLofNJ.exportFn("athena_image",fn (_,arg1::_) => (Athena.runWithStarterFile(SOME(arg1)); OS.Process.success));` <br> if you want the executable to take as input an initial Athena file, execute it, and then go into the usual Athena REPL.<br>This will also save a file `athena_image.x86-linux` locally.
 
 * To start the program with an input file, do the following: `sml @SMLload=athenaImage.x86-linux input_file.ath`
